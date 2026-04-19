@@ -1,0 +1,15 @@
+Alice Brown
+DevOps Engineer
+
+Experience:
+- 7 years in infrastructure automation
+- CI/CD pipelines with Jenkins and GitLab
+- Cloud architecture on AWS
+
+Skills:
+- Python, Bash, PowerShell
+- Docker, Kubernetes, Terraform
+- AWS, Azure
+
+Education:
+- BS Computer Engineering, Engineering University

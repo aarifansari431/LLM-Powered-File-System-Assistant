@@ -1,0 +1,15 @@
+Jane Smith
+Data Scientist
+
+Experience:
+- 4 years in machine learning with Python
+- Data analysis using Pandas and NumPy
+- Visualization with Matplotlib and Seaborn
+
+Skills:
+- Python, R, SQL
+- TensorFlow, Scikit-learn
+- AWS, GCP
+
+Education:
+- MS Data Science, Tech University

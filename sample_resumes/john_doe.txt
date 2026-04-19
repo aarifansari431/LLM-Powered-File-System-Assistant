@@ -1,0 +1,14 @@
+John Doe
+Software Engineer
+
+Experience:
+- 5 years of Python development
+- Web development with Django and Flask
+- Database management with PostgreSQL
+
+Skills:
+- Python, JavaScript, SQL
+- AWS, Docker, Kubernetes
+
+Education:
+- BS Computer Science, University of Tech

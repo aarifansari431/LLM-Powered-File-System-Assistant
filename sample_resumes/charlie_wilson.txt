@@ -1,0 +1,15 @@
+Charlie Wilson
+Full Stack Developer
+
+Experience:
+- 3 years developing MERN stack applications
+- API development with Node.js and Express
+- Database design with MongoDB
+
+Skills:
+- JavaScript, Python, Java
+- React, Node.js, MongoDB
+- Git, Agile methodologies
+
+Education:
+- BS Software Engineering, Code University

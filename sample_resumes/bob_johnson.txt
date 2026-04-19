@@ -1,0 +1,15 @@
+Bob Johnson
+Frontend Developer
+
+Experience:
+- 6 years building web applications
+- Expertise in React and Angular
+- UI/UX design with Figma
+
+Skills:
+- JavaScript, TypeScript, HTML/CSS
+- React, Angular, Vue.js
+- Node.js, Express
+
+Education:
+- BA Web Development, Design College
